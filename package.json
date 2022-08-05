@@ -15,11 +15,11 @@
     "web-vitals": "^1.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "runweb": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
-    "both": "concurrently \"npm run start\"  \"nodemon  backend/index.js\""
+    "start": "concurrently \"npm run runweb\"  \"nodemon  backend/index.js\""
   },
   "eslintConfig": {
     "extends": [
