@@ -2,7 +2,7 @@ import NoteContext from "./NoteContext";
 import { useState } from "react";
 
 const NoteState = (props) => {
-  const Host = "http://localhost:5000";
+  const Host = process.env.REACT_APP_backend;
   const notesInitial = [];
   const [notes, setNotes] = useState(notesInitial);
 

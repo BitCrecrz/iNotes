@@ -1,5 +1,6 @@
 import React, {useState} from "react";
 import { useHistory } from 'react-router-dom';
+require('dotenv').config()
 
 const Login = () => {
 
@@ -8,7 +9,7 @@ const [credentials, setCredentials] = useState({email:"", password:""})
     const onSubmit = async (e)=>{
         e.preventDefault();
         // Api Call
-        const response = await fetch("http://localhost:5000/api/auth/login", {
+        const response = await fetch(`${process.env.REACT_APP_backend}/api/auth/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"          
